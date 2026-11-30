@@ -1,0 +1,4 @@
+fern/docs.yml linguist-generated=true
+fern/docs/synced/** linguist-generated=true
+mintlify/** linguist-generated=true
+readme/** linguist-generated=true

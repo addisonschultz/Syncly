@@ -17,6 +17,9 @@ jobs:
         with:
           node-version: "24"
 
+      - name: Convert GitBook docs
+        run: node scripts/convert-docs.mjs
+
       - name: Setup Fern CLI
         uses: fern-api/setup-fern-cli@v1
 

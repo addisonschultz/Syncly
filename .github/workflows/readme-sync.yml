@@ -1,0 +1,35 @@
+name: readme-sync
+
+# Uploads the generated ReadMe docs and changelog with the rdme CLI (v10, ReadMe Refactored projects).
+# Needs a README_API_KEY repository secret, and the categories used in readme/docs/*/ must already
+# exist in ReadMe (rdme v10 cannot create categories).
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+
+      - name: Convert GitBook docs
+        run: node scripts/convert-docs.mjs
+
+      - name: Upload guides
+        uses: readmeio/rdme@v10
+        with:
+          rdme: docs upload ./readme/docs --key=${{ secrets.README_API_KEY }}
+
+      - name: Upload changelog
+        uses: readmeio/rdme@v10
+        with:
+          rdme: changelog upload ./readme/changelog --key=${{ secrets.README_API_KEY }}
