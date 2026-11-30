@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "fb94bb2e49f36bf978e40ceec55c9199eb54e531beaef1966a3d74c02978fe44",
+  "docsUrl": "https://syncly.docs.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "572bf89d934c52de747c1fad185136827eeb0ce7",
+    "label": "2026-11-19-layout3-centered-tabs"
+  }
+}
