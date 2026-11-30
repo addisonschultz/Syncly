@@ -1,6 +1,7 @@
 ---
 title: "Setting Up Team Calendars"
-excerpt: "Learn how to create a shared team calendar and invite your colleagues."
+content:
+  excerpt: "Learn how to create a shared team calendar and invite your colleagues."
 slug: "setting-up-team-calendars"
 category:
   uri: "guides"

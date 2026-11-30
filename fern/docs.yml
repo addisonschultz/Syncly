@@ -77,7 +77,7 @@ navigation:
     slug: changelog
 colors:
   accent-primary:
-    light: "#4EAAC8"
+    light: "#3895B3"
     dark: "#4EAAC8"
   background:
     light: "#FFFFFF"

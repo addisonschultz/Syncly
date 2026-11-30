@@ -1,6 +1,7 @@
 ---
 title: "Booking links"
-excerpt: "Share a public link that lets anyone pick an open time on your calendar and book it."
+content:
+  excerpt: "Share a public link that lets anyone pick an open time on your calendar and book it."
 slug: "booking-links"
 category:
   uri: "calendar"

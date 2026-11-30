@@ -1,6 +1,7 @@
 ---
 title: "Free/busy"
-excerpt: "See when a teammate is busy without seeing what their events are."
+content:
+  excerpt: "See when a teammate is busy without seeing what their events are."
 slug: "free-busy"
 category:
   uri: "calendar"

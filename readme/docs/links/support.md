@@ -1,6 +1,7 @@
 ---
 title: "Support"
-excerpt: "Support contacts, hours, and response targets."
+content:
+  excerpt: "Support contacts, hours, and response targets."
 slug: "support"
 category:
   uri: "links"

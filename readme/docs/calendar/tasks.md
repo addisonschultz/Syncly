@@ -1,6 +1,7 @@
 ---
 title: "Tasks"
-excerpt: "Manage personal and calendar-linked tasks with the Tasks API."
+content:
+  excerpt: "Manage personal and calendar-linked tasks with the Tasks API."
 slug: "tasks"
 category:
   uri: "calendar"
