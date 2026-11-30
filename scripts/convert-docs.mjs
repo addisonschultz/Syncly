@@ -283,6 +283,7 @@ function frontmatter(obj) {
   const emit = (o, indent) => {
     for (const [k, v] of Object.entries(o)) {
       if (v === undefined || v === '') continue;
+      if (typeof v === 'object' && Object.values(v).every((x) => x === undefined || x === '')) continue;
       if (typeof v === 'object') { lines.push(`${indent}${k}:`); emit(v, `${indent}  `); }
       else lines.push(`${indent}${k}: ${typeof v === 'string' ? JSON.stringify(v) : v}`);
     }
@@ -362,7 +363,7 @@ ${navYaml}
     slug: changelog
 colors:
   accent-primary:
-    light: "#4EAAC8"
+    light: "#3895B3"
     dark: "#4EAAC8"
   background:
     light: "#FFFFFF"
@@ -378,6 +379,12 @@ logo:
   light: docs/assets/logo.svg
   height: 20
 favicon: docs/assets/favicon.svg
+redirects:
+  # URLs from the Fern starter site, which the GitBook pages replaced.
+  - source: "/welcome"
+    destination: "/introduction"
+  - source: "/guides/coming-soon"
+    destination: "/guides/overview"
 css:
   - styles.css
   - docs/assets/onboarding-theme.css
@@ -434,7 +441,7 @@ function writeReadme(pages, pageIndex, changelog) {
     for (const g of groups) {
       g.pages.forEach((p, position) => {
         write(`${OUT.readme}/docs/${slugify(g.group)}/${p.readmeSlug}.md`,
-          frontmatter({ title: p.title, excerpt: p.description, slug: p.readmeSlug, category: { uri: slugify(g.group) }, position }) + '\n' +
+          frontmatter({ title: p.title, content: { excerpt: p.description || undefined }, slug: p.readmeSlug, category: { uri: slugify(g.group) }, position }) + '\n' +
           convert(p.body, { srcPath: p.srcPath, target: 'readme', pageIndex }));
       });
     }

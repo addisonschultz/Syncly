@@ -1,6 +1,7 @@
 ---
 title: "Overview"
-excerpt: "Plan work, coordinate schedules, and sync calendars in Syncly."
+content:
+  excerpt: "Plan work, coordinate schedules, and sync calendars in Syncly."
 slug: "calendar-overview"
 category:
   uri: "calendar"

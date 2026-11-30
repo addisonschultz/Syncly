@@ -1,6 +1,7 @@
 ---
 title: "Community"
-excerpt: "Join other Syncly users, builders, and admins."
+content:
+  excerpt: "Join other Syncly users, builders, and admins."
 slug: "community"
 category:
   uri: "links"

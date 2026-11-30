@@ -1,6 +1,7 @@
 ---
 title: "Availability"
-excerpt: "Set the weekly hours you accept bookings, plus buffers, notice, and how far ahead people can book."
+content:
+  excerpt: "Set the weekly hours you accept bookings, plus buffers, notice, and how far ahead people can book."
 slug: "availability"
 category:
   uri: "calendar"

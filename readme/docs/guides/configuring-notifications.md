@@ -1,6 +1,7 @@
 ---
 title: "Configuring Notifications"
-excerpt: "Customize how and when Syncly alerts you about upcoming events and changes."
+content:
+  excerpt: "Customize how and when Syncly alerts you about upcoming events and changes."
 slug: "configuring-notifications"
 category:
   uri: "guides"

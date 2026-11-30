@@ -25,4 +25,6 @@ jobs:
         uses: fern-api/setup-fern-cli@v1
 
       - name: Check API is valid
-        run: fern check
+        env:
+          FERN_TOKEN: ${{ secrets.FERN_TOKEN }}
+        run: fern check --warnings

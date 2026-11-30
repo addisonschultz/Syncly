@@ -1,6 +1,7 @@
 ---
 title: "Preferences"
-excerpt: "Mock page for notification settings."
+content:
+  excerpt: "Mock page for notification settings."
 slug: "preferences"
 category:
   uri: "notifications"

@@ -1,6 +1,7 @@
 ---
 title: "Sharing"
-excerpt: "Mock page for calendar sharing features."
+content:
+  excerpt: "Mock page for calendar sharing features."
 slug: "sharing"
 category:
   uri: "calendar"

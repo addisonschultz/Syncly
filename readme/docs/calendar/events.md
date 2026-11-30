@@ -1,6 +1,7 @@
 ---
 title: "Events"
-excerpt: "Mock page for calendar event workflows."
+content:
+  excerpt: "Mock page for calendar event workflows."
 slug: "events"
 category:
   uri: "calendar"

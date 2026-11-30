@@ -1,6 +1,7 @@
 ---
 title: "Overview"
-excerpt: "Learn how Syncly notifications work across channels, triggers, and preferences."
+content:
+  excerpt: "Learn how Syncly notifications work across channels, triggers, and preferences."
 slug: "notifications-overview"
 category:
   uri: "notifications"

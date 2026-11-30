@@ -1,6 +1,7 @@
 ---
 title: "Guides"
-excerpt: "Step-by-step guides for getting the most out of Syncly."
+content:
+  excerpt: "Step-by-step guides for getting the most out of Syncly."
 slug: "guides-overview"
 category:
   uri: "guides"
