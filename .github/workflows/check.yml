@@ -25,4 +25,4 @@ jobs:
         uses: fern-api/setup-fern-cli@v1
 
       - name: Check API is valid
-        run: fern check
+        run: fern check --warnings

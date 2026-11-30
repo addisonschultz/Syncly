@@ -93,6 +93,12 @@ logo:
   light: docs/assets/logo.svg
   height: 20
 favicon: docs/assets/favicon.svg
+redirects:
+  # URLs from the Fern starter site, which the GitBook pages replaced.
+  - source: "/welcome"
+    destination: "/introduction"
+  - source: "/guides/coming-soon"
+    destination: "/guides/overview"
 css:
   - styles.css
   - docs/assets/onboarding-theme.css
