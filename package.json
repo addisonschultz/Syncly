@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "tsx src/index.ts",
-    "build": "tsc"
+    "build": "tsc",
+    "docs:convert": "node scripts/convert-docs.mjs"
   },
   "dependencies": {
     "@hono/node-server": "^1.13.7",
